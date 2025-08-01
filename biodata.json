@@ -1,0 +1,22 @@
+{
+    "nama" : "kalisa puspa dianti",
+    "tempat_lahir" : "bandung",
+    "tanggal_lahir" : "2008-11-12",
+   
+    "alamat" : {
+        "jalan" : "TKI 1, komplek industri RT 01 RW01",
+        "desa" : "sayati",
+        "kecamatan" : "margahayu"
+    },
+    "hobi" : [
+        "nongkrong/bermain",
+        "menari",
+        "memasak"
+    ],
+    "kontak" : {
+        "email" : "12kalisapuspa@gmail.com",
+        "whatsaap" : "081299806896",
+        "github" : "kalisapuspa",
+        "instagram" : "pspt.ica"
+    }
+}
