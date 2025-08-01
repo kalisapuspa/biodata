@@ -1,0 +1,131 @@
+{
+    "nama" : "beedrill",
+    "tinggi" : "1.0 m",
+    "berat" : "29.5 kg",
+    "kemampuan" : "firasat buruk",
+    "kategori" : "pekomon lebah beracun",
+    "jenis kelamin" : "cewe / cowo",
+    
+    "tipe" : [
+        "serangga",
+        "racun"
+    ],
+    "kelemahan" : [
+        "api",
+        "terbang",
+        "psychic",
+        "bebatuan"
+    ],
+    "bentuk" : [
+        "beedrill",
+        "mega beedrill"
+    ],
+    "statistik" : [
+        "HP",
+        "serangan",
+        "pertahanan",
+        "serangan khusus",
+        "pertahanan khusus",
+        "kecepatan"
+    ],
+
+    "nama 1" : "charmander",
+    "tinggi 1" : "0.6 m",
+    "berat 1" : "8.6 kg",
+    "kemampuan 1" : "kobar api",
+    "kategori 1" : "pokemon kadal",
+    "jenis kelamin 1" : "cewe / cowo",
+
+    "tipe 1" : [
+        "api"
+    ],
+    "kelemahan 1" : [
+        "air",
+        "tanah",
+        "bebatuan"
+    ],
+    "statistik 1" : [
+        "HP",
+        "serangan",
+        "pertahanan",
+        "serangan khusus",
+        "pertahanan khusus",
+        "kecepatan"
+    ],
+
+    "nama 2" : "butterfree",
+    "tinggi 2" : "17.0 m~",
+    "berat 2" : "???.? kg",
+    "kemampuan 2" : "mata majemuk",
+    "kategori 2" : "-",
+    "jenis kelamin 2" : "cewe / cowo",
+
+    "tipe 2" : [
+        "serangga",
+        "terbang"
+    ],
+    "kelemahan 2" : [
+        "api",
+        "listrik",
+        "es",
+        "terbang",
+        "bebatuan"
+    ],
+    "statistik 2" : [
+        "HP",
+        "serangan",
+        "pertahanan",
+        "serngan khusus",
+        "perthanan khusus",
+        "kecepatan"
+    ],
+
+    "nama 3" : "bulbasaur",
+    "tinggi 3" : "0.7 m",
+    "berat 3" : "6.9 kg",
+    "kemampuan 3" : "hijau rindang",
+    "kategori 3" : "pokemon bibit",
+    "jenis kelamin 3" : "cewe / cowo",
+
+    "tipe 3" :[
+        "daun",
+        "racun"
+    ],
+    "kelemahan 3" : [
+        "api",
+        "es",
+        "terbang",
+        "psychic"
+    ],
+    "statistik 3" : [
+        "HP",
+        "serangan",
+        "pertahanan",
+        "serangan khusus",
+        "pertahanan khusus",
+        "kecepatan"
+    ],
+
+    "nama 4" : "squirtle",
+    "tinggi 4" : "0.5 m",
+    "berat 4" : "9.0 kg",
+    "kemampuan 4" : "arus deras",
+    "kategori 4" : "pokemon anak kura-kura",
+    "jenis kelamin 4" : "cewe / cowo",
+
+    "tipe 4" :[
+        "air"
+    ],
+    "kelemahan 4" : [
+        "daun",
+        "listrik"
+    ],
+    "statistik 4" : [
+        "HP",
+        "serangan",
+        "pertahanan",
+        "serangan khusus",
+        "pertahanan khusus",
+        "kecepatan"
+    ]
+}
